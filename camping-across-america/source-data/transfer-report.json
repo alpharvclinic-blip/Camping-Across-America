@@ -1,0 +1,208 @@
+{
+  "totalMappedPlaces": 5643,
+  "totalSourceRowsIncludingHeaders": 5650,
+  "nonPlaceRows": 7,
+  "placesWithoutGooglePin": [
+    {
+      "layer": "Passport America- Red",
+      "name": "J & J's Place at the Springs",
+      "city": "Coffee Springs",
+      "state": "Alabama",
+      "zip": "36318"
+    }
+  ],
+  "categories": [
+    {
+      "id": "thousand-trails",
+      "name": "Thousand Trails",
+      "color": "#558B2F",
+      "count": 85
+    },
+    {
+      "id": "encore",
+      "name": "Encore Parks",
+      "color": "#0288D1",
+      "count": 149
+    },
+    {
+      "id": "passport-america",
+      "name": "Passport America",
+      "color": "#E65100",
+      "count": 1140
+    },
+    {
+      "id": "passport-winter",
+      "name": "Passport Winter Spots",
+      "color": "#E65100",
+      "count": 31
+    },
+    {
+      "id": "bass-pro",
+      "name": "Bass Pro",
+      "color": "#9C27B0",
+      "count": 129
+    },
+    {
+      "id": "cabelas",
+      "name": "Cabela's",
+      "color": "#4E342E",
+      "count": 36
+    },
+    {
+      "id": "walmart",
+      "name": "Walmart",
+      "color": "#3949AB",
+      "count": 3853
+    },
+    {
+      "id": "cracker-barrel",
+      "name": "Cracker Barrel",
+      "color": "#FFEA00",
+      "count": 157
+    },
+    {
+      "id": "national-parks",
+      "name": "National Parks",
+      "color": "#795548",
+      "count": 63
+    }
+  ],
+  "layers": [
+    {
+      "sourceLayer": "Thousand Trails- Green",
+      "category": "thousand-trails",
+      "sourceRows": 88,
+      "nonPlaceHeaderRows": 3,
+      "mappedPlaces": 85,
+      "colorsInSource": [
+        "#icon-1899-558B2F"
+      ],
+      "emptyCity": 0,
+      "emptyState": 0,
+      "headerRows": [
+        "Comprehensive directory of all 85 Thousand Trails campgrounds across North America",
+        "(blank)",
+        "#"
+      ]
+    },
+    {
+      "sourceLayer": "Enore parks- Light Blue",
+      "category": "encore",
+      "sourceRows": 153,
+      "nonPlaceHeaderRows": 4,
+      "mappedPlaces": 149,
+      "colorsInSource": [
+        "#icon-1899-0288D1"
+      ],
+      "emptyCity": 0,
+      "emptyState": 0,
+      "headerRows": [
+        "Complete list formatted for Trails Collection & Encore Network analysis",
+        "(blank)",
+        "Name",
+        "Total Properties Count:"
+      ]
+    },
+    {
+      "sourceLayer": "Passport America- Red",
+      "category": "passport-america",
+      "sourceRows": 1140,
+      "nonPlaceHeaderRows": 0,
+      "mappedPlaces": 1140,
+      "colorsInSource": [
+        "#icon-1899-E65100"
+      ],
+      "emptyCity": 0,
+      "emptyState": 0,
+      "placesWithoutPin": [
+        "J & J's Place at the Springs"
+      ]
+    },
+    {
+      "sourceLayer": "Passport Winter spots",
+      "category": "passport-winter",
+      "sourceRows": 31,
+      "nonPlaceHeaderRows": 0,
+      "mappedPlaces": 31,
+      "colorsInSource": [
+        "#icon-1899-E65100"
+      ],
+      "emptyCity": 0,
+      "emptyState": 0
+    },
+    {
+      "sourceLayer": "Bass Pro-Purple",
+      "category": "bass-pro",
+      "sourceRows": 129,
+      "nonPlaceHeaderRows": 0,
+      "mappedPlaces": 129,
+      "colorsInSource": [
+        "#icon-1899-9C27B0"
+      ],
+      "emptyCity": 0,
+      "emptyState": 0
+    },
+    {
+      "sourceLayer": "Cabela-Black",
+      "category": "cabelas",
+      "sourceRows": 36,
+      "nonPlaceHeaderRows": 0,
+      "mappedPlaces": 36,
+      "colorsInSource": [
+        "#icon-1899-4E342E"
+      ],
+      "emptyCity": 0,
+      "emptyState": 0
+    },
+    {
+      "sourceLayer": "Walmart- Dark Blue",
+      "category": "walmart",
+      "sourceRows": 2000,
+      "nonPlaceHeaderRows": 0,
+      "mappedPlaces": 2000,
+      "colorsInSource": [
+        "#icon-1899-3949AB"
+      ],
+      "emptyCity": 0,
+      "emptyState": 0
+    },
+    {
+      "sourceLayer": "Walmart 2- Dark Blue",
+      "category": "walmart",
+      "sourceRows": 1853,
+      "nonPlaceHeaderRows": 0,
+      "mappedPlaces": 1853,
+      "colorsInSource": [
+        "#icon-1899-3949AB"
+      ],
+      "emptyCity": 0,
+      "emptyState": 0
+    },
+    {
+      "sourceLayer": "Cracker Barrel- Yellow",
+      "category": "cracker-barrel",
+      "sourceRows": 157,
+      "nonPlaceHeaderRows": 0,
+      "mappedPlaces": 157,
+      "colorsInSource": [
+        "#icon-1899-FFEA00"
+      ],
+      "emptyCity": 0,
+      "emptyState": 0
+    },
+    {
+      "sourceLayer": "National Parks- Brown",
+      "category": "national-parks",
+      "sourceRows": 63,
+      "nonPlaceHeaderRows": 0,
+      "mappedPlaces": 63,
+      "colorsInSource": [
+        "#icon-1899-795548"
+      ],
+      "emptyCity": 0,
+      "emptyState": 0
+    }
+  ],
+  "warnings": [],
+  "placesWithEmptyCity": 0
+}
